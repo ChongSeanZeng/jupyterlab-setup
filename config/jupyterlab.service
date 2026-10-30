@@ -1,0 +1,16 @@
+[Unit]
+Description=JupyterLab (__BASE_URL__ on __IP__:__PORT__, behind a reverse proxy)
+After=network.target
+
+[Service]
+Type=simple
+User=__USER__
+Environment=HOME=__HOME__
+Environment=PATH=__VENV__/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+WorkingDirectory=__HOME__
+ExecStart=__VENV__/bin/jupyter lab --config=__HOME__/.jupyter/jupyter_server_config.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

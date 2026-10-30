@@ -1,0 +1,23 @@
+# JupyterLab + extensions (versions as on the source VM, 2026-10)
+jupyterlab==4.6.5
+jupyter_server==2.21.1
+ipykernel==7.1.0
+ipywidgets==8.1.9
+nbformat==5.10.4
+nbconvert==7.17.2
+
+# Data
+duckdb==1.5.4
+polars==1.35.2
+pyarrow==22.0.0
+pandas==2.3.3
+
+# Plotting: Altair (Polars df.plot backend) and hvPlot/Bokeh/Panel.
+# pyviz_comms and jupyter_bokeh ship the JupyterLab front-end extensions.
+altair==6.0.0
+hvplot==0.12.2
+holoviews==1.23.2
+bokeh==3.10.1
+panel==1.10.0
+pyviz_comms==3.0.6
+jupyter_bokeh==4.1.0
